@@ -3,3 +3,40 @@
         {{l}}  
     </li>
 </ul>>
+
+<br>
+
+@if(media >= 7){<p>Aprovado(a)</p>}
+@else if (media>=5){<p>Em exame</p>}
+@if (media<5){<p>Reprovado(a)</p>}
+
+<br>
+
+<!--@for (item  of itens; track $index) {} -->
+
+@for (n of nomes; track $index) {<p>{{$index + 1}}-{{n}}</p>}
+
+<br>
+
+@for (n of nomes; track $index) {<p>{{$first}}-{{n}}</p>}
+
+<br>
+
+@for (n of nomes; track $index) {<p>{{$count}}-{{n}}</p>}
+
+<br>
+
+@for (n of nomes; track $index) {<p>{{$last}}-{{n}}</p>}
+
+<br>
+
+@for (n of nomes; track $index) {<p>{{$odd}}-{{n}}</p>}
+
+<br>
+
+@switch (linguagem) {
+    @case ('HTML') {<p>Linguagem de Marcação</p>}
+    @case('CSS') {<p>Linguagem de Estilo</p>}
+    @case ('JS') {<p>Linguagem de Programação</p>}
+    @default {<p>Linguagem não encontrada</p>}
+}

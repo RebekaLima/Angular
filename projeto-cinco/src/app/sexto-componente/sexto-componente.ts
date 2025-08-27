@@ -15,4 +15,9 @@ export class SextoComponente {
     'Aprovado'
   ];
 
+  media:number=3;
+
+  nomes:string[] = ['Ralf', 'Angelica', 'Danilo', 'Camila'];
+
+  linguagem:string = 'HTML';
 }
